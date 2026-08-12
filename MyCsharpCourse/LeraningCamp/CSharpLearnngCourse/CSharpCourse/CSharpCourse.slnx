@@ -1,0 +1,12 @@
+<Solution>
+  <Project Path="Arrrays/Arrrays.csproj" Id="3aa64ea5-4009-4a70-b4e6-7b30b539ae9c" />
+  <Project Path="Clases/Clases.csproj" Id="8e84c91b-654e-4b04-94c7-a16b3bc3269a" />
+  <Project Path="Conditionals/Conditionals.csproj" Id="e1043a86-7db4-4da9-b2db-02e86c8f37eb" />
+  <Project Path="Interfaces/Interfaces.csproj" Id="9cfa975d-b41c-4e77-ae62-22956d643d50" />
+  <Project Path="IterfacesDemo/IterfacesDemo.csproj" Id="f1c2cb3a-b440-43a2-ace5-613045c39c98" />
+  <Project Path="Loops/Loops.csproj" Id="10dbefee-b10a-4644-8a4f-e2ee4c3d1768" />
+  <Project Path="Methods/Methods.csproj" Id="97beee11-3ff8-41b6-b579-ab77f6c35648" />
+  <Project Path="Recaodemo1/Recaodemo1.csproj" Id="f42d2a9f-3230-411f-8b8c-fcda5e1e468a" />
+  <Project Path="Strings/Strings.csproj" Id="a2eb2d81-554d-47c1-81a3-a1d347abca7a" />
+  <Project Path="TypesAndVariables/TypesAndVariables.csproj" Id="a37f393f-8e1f-4397-8fae-cfe875222092" />
+</Solution>
